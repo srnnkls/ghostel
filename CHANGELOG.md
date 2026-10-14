@@ -512,6 +512,11 @@ All notable changes to this project will be documented in this file.
 - Nerd-font icons followed by a bold, colored, hyperlinked or
   prompt-semantic space (lsd, eza, shell prompts) render at full width
   instead of being squeezed into one cell.
+- A window pixel-scrolled past the last row (e.g. with ultra-scroll or
+  `pixel-scroll-precision-mode`) keeps its position across redraws
+  instead of snapping back to the bottom.  Output renders into the blank
+  space below the last row, and the window follows again once that
+  space is filled.
 
 ## [0.57.0] — 2026-10-09
 
